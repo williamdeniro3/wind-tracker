@@ -9121,6 +9121,13 @@
           "windDir": null,
           "total": 54.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-04T19:37:32+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 53.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9157,6 +9164,13 @@
           "windMph": 15,
           "windDir": null,
           "total": 45.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-04T19:37:32+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 44.5,
           "book": "DraftKings"
         }
       ],
@@ -9195,6 +9209,43 @@
           "windDir": null,
           "total": 44.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-04T19:37:32+00:00",
+          "windMph": 20,
+          "windDir": null,
+          "total": 43.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873097",
+      "league": "NFL",
+      "season": 2026,
+      "week": 13,
+      "kickoff": "2026-12-06T18:00Z",
+      "homeTeam": "Cleveland",
+      "awayTeam": "Cincinnati",
+      "homeAbbr": "CLE",
+      "awayAbbr": "CIN",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Huntington Bank Field",
+      "espnId": "401873097",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-cin-cle",
+      "firstSeen": "2026-12-04T19:37:32+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-04T19:37:32+00:00",
+          "windMph": 14,
+          "windDir": null,
+          "total": 41.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9232,6 +9283,13 @@
           "windDir": null,
           "total": 38.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-04T19:37:32+00:00",
+          "windMph": 16,
+          "windDir": null,
+          "total": 37.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9239,5 +9297,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-03T13:08:42+00:00"
+  "updatedAt": "2026-12-04T19:37:34+00:00"
 }
