@@ -9325,6 +9325,43 @@
           "windDir": null,
           "total": 36.5,
           "book": "Draft Kings"
+        },
+        {
+          "at": "2026-12-06T19:04:45+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 36.5,
+          "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873108",
+      "league": "NFL",
+      "season": 2026,
+      "week": 13,
+      "kickoff": "2026-12-08T01:15Z",
+      "homeTeam": "Seattle",
+      "awayTeam": "Dallas",
+      "homeAbbr": "SEA",
+      "awayAbbr": "DAL",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Lumen Field",
+      "espnId": "401873108",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-dal-sea",
+      "firstSeen": "2026-12-06T19:04:45+00:00",
+      "openingTotal": 48.5,
+      "readings": [
+        {
+          "at": "2026-12-06T19:04:45+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 51.5,
+          "book": "Draft Kings"
         }
       ],
       "closingTotal": null,
@@ -9332,5 +9369,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-05T19:07:29+00:00"
+  "updatedAt": "2026-12-06T19:04:46+00:00"
 }
