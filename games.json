@@ -9386,10 +9386,73 @@
           "book": "DraftKings"
         }
       ],
+      "closingTotal": 50.5,
+      "score": {
+        "home": 36,
+        "away": 10
+      },
+      "bet": null
+    },
+    {
+      "id": "NFL-401873110",
+      "league": "NFL",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "homeTeam": "Cleveland",
+      "awayTeam": "Atlanta",
+      "homeAbbr": "CLE",
+      "awayAbbr": "ATL",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Huntington Bank Field",
+      "espnId": "401873110",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-atl-cle",
+      "firstSeen": "2026-12-08T22:14:20+00:00",
+      "openingTotal": 40.5,
+      "readings": [
+        {
+          "at": "2026-12-08T22:14:20+00:00",
+          "windMph": 13,
+          "windDir": null,
+          "total": 35.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873111",
+      "league": "NFL",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "homeTeam": "Miami",
+      "awayTeam": "Chicago",
+      "homeAbbr": "MIA",
+      "awayAbbr": "CHI",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Hard Rock Stadium",
+      "espnId": "401873111",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-chi-mia",
+      "firstSeen": "2026-12-08T22:14:20+00:00",
+      "openingTotal": 46.5,
+      "readings": [
+        {
+          "at": "2026-12-08T22:14:20+00:00",
+          "windMph": 16,
+          "windDir": null,
+          "total": 43.5,
+          "book": "DraftKings"
+        }
+      ],
       "closingTotal": null,
       "score": null,
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-08T00:21:25+00:00"
+  "updatedAt": "2026-12-08T22:14:21+00:00"
 }
