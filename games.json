@@ -9137,8 +9137,11 @@
           "book": "Draft Kings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 54.5,
+      "score": {
+        "home": 12,
+        "away": 20
+      },
       "bet": null
     },
     {
@@ -9188,8 +9191,11 @@
           "book": "Draft Kings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 42.5,
+      "score": {
+        "home": 27,
+        "away": 9
+      },
       "bet": null
     },
     {
@@ -9239,8 +9245,11 @@
           "book": "Draft Kings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 41.5,
+      "score": {
+        "home": 27,
+        "away": 20
+      },
       "bet": null
     },
     {
@@ -9276,8 +9285,11 @@
           "book": "Draft Kings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 39.5,
+      "score": {
+        "home": 27,
+        "away": 10
+      },
       "bet": null
     },
     {
@@ -9334,8 +9346,11 @@
           "book": "Draft Kings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 36.5,
+      "score": {
+        "home": 13,
+        "away": 10
+      },
       "bet": null
     },
     {
@@ -9362,6 +9377,13 @@
           "windDir": null,
           "total": 51.5,
           "book": "Draft Kings"
+        },
+        {
+          "at": "2026-12-08T00:21:24+00:00",
+          "windMph": 12,
+          "windDir": null,
+          "total": 51.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9369,5 +9391,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-06T19:04:46+00:00"
+  "updatedAt": "2026-12-08T00:21:25+00:00"
 }
