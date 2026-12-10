@@ -9417,6 +9417,13 @@
           "windDir": null,
           "total": 35.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-10T01:19:20+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 35.5,
+          "book": "Draft Kings"
         }
       ],
       "closingTotal": null,
@@ -9447,6 +9454,103 @@
           "windDir": null,
           "total": 43.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-10T01:19:20+00:00",
+          "windMph": 17,
+          "windDir": null,
+          "total": 40.5,
+          "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873113",
+      "league": "NFL",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "homeTeam": "Washington",
+      "awayTeam": "Houston",
+      "homeAbbr": "WSH",
+      "awayAbbr": "HOU",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Northwest Stadium",
+      "espnId": "401873113",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-hou-was",
+      "firstSeen": "2026-12-10T01:19:20+00:00",
+      "openingTotal": 44.5,
+      "readings": [
+        {
+          "at": "2026-12-10T01:19:20+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 44.5,
+          "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873114",
+      "league": "NFL",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "homeTeam": "Philadelphia",
+      "awayTeam": "Indianapolis",
+      "homeAbbr": "PHI",
+      "awayAbbr": "IND",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Lincoln Financial Field",
+      "espnId": "401873114",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-ind-phi",
+      "firstSeen": "2026-12-10T01:19:20+00:00",
+      "openingTotal": 46.5,
+      "readings": [
+        {
+          "at": "2026-12-10T01:19:20+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 41.5,
+          "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873123",
+      "league": "NFL",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-15T01:15Z",
+      "homeTeam": "Jacksonville",
+      "awayTeam": "Pittsburgh",
+      "homeAbbr": "JAX",
+      "awayAbbr": "PIT",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "EverBank Stadium",
+      "espnId": "401873123",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-pit-jax",
+      "firstSeen": "2026-12-10T01:19:20+00:00",
+      "openingTotal": 44.5,
+      "readings": [
+        {
+          "at": "2026-12-10T01:19:20+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 38.5,
+          "book": "Draft Kings"
         }
       ],
       "closingTotal": null,
@@ -9454,5 +9558,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-08T22:14:21+00:00"
+  "updatedAt": "2026-12-10T01:19:22+00:00"
 }
