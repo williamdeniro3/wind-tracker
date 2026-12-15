@@ -9677,10 +9677,133 @@
           "book": "Draft Kings"
         }
       ],
+      "closingTotal": 36.5,
+      "score": {
+        "home": 27,
+        "away": 9
+      },
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401932016",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-17T00:30Z",
+      "homeTeam": "Fresno State",
+      "awayTeam": "South Alabama",
+      "homeAbbr": "FRES",
+      "awayAbbr": "USA",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Hiram Bithorn Stadium",
+      "espnId": "401932016",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-16/usa-vs-fres",
+      "firstSeen": "2026-12-15T08:21:00+00:00",
+      "openingTotal": 55.5,
+      "readings": [
+        {
+          "at": "2026-12-15T08:21:00+00:00",
+          "windMph": 10,
+          "windDir": "E",
+          "total": 55.5,
+          "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873128",
+      "league": "NFL",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "homeTeam": "Pittsburgh",
+      "awayTeam": "Baltimore",
+      "homeAbbr": "PIT",
+      "awayAbbr": "BAL",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Acrisure Stadium",
+      "espnId": "401873128",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-bal-pit",
+      "firstSeen": "2026-12-15T08:21:00+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-15T08:21:00+00:00",
+          "windMph": 14,
+          "windDir": null,
+          "total": 38.5,
+          "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873133",
+      "league": "NFL",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "homeTeam": "Green Bay",
+      "awayTeam": "Miami",
+      "homeAbbr": "GB",
+      "awayAbbr": "MIA",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Lambeau Field",
+      "espnId": "401873133",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-mia-gb",
+      "firstSeen": "2026-12-15T08:21:00+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-15T08:21:00+00:00",
+          "windMph": 13,
+          "windDir": null,
+          "total": 43.5,
+          "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873131",
+      "league": "NFL",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "homeTeam": "Tennessee",
+      "awayTeam": "Indianapolis",
+      "homeAbbr": "TEN",
+      "awayAbbr": "IND",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Nissan Stadium",
+      "espnId": "401873131",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-ind-ten",
+      "firstSeen": "2026-12-15T08:21:00+00:00",
+      "openingTotal": 47.5,
+      "readings": [
+        {
+          "at": "2026-12-15T08:21:00+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 47.5,
+          "book": "Draft Kings"
+        }
+      ],
       "closingTotal": null,
       "score": null,
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-14T02:21:32+00:00"
+  "updatedAt": "2026-12-15T08:21:07+00:00"
 }
