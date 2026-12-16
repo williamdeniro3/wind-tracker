@@ -9703,11 +9703,11 @@
       "openingTotal": 55.5,
       "readings": [
         {
-          "at": "2026-12-15T08:21:00+00:00",
-          "windMph": 10,
+          "at": "2026-12-16T04:57:14+00:00",
+          "windMph": 11,
           "windDir": "E",
           "total": 55.5,
-          "book": "Draft Kings"
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9733,11 +9733,11 @@
       "openingTotal": 45.5,
       "readings": [
         {
-          "at": "2026-12-15T08:21:00+00:00",
-          "windMph": 14,
+          "at": "2026-12-16T04:57:14+00:00",
+          "windMph": 15,
           "windDir": null,
           "total": 38.5,
-          "book": "Draft Kings"
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9763,11 +9763,11 @@
       "openingTotal": 45.5,
       "readings": [
         {
-          "at": "2026-12-15T08:21:00+00:00",
-          "windMph": 13,
+          "at": "2026-12-16T04:57:14+00:00",
+          "windMph": 14,
           "windDir": null,
-          "total": 43.5,
-          "book": "Draft Kings"
+          "total": 42.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9793,11 +9793,71 @@
       "openingTotal": 47.5,
       "readings": [
         {
-          "at": "2026-12-15T08:21:00+00:00",
+          "at": "2026-12-16T04:57:14+00:00",
           "windMph": 10,
           "windDir": null,
-          "total": 47.5,
-          "book": "Draft Kings"
+          "total": 48.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873139",
+      "league": "NFL",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-22T01:15Z",
+      "homeTeam": "Kansas City",
+      "awayTeam": "New England",
+      "homeAbbr": "KC",
+      "awayAbbr": "NE",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Arrowhead Stadium",
+      "espnId": "401873139",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-ne-kc",
+      "firstSeen": "2026-12-16T04:57:14+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-16T04:57:14+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 38.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401874410",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-22T22:00Z",
+      "homeTeam": "Georgia Southern",
+      "awayTeam": "Toledo",
+      "homeAbbr": "GASO",
+      "awayAbbr": "TOL",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Acrisure Bounce House",
+      "espnId": "401874410",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-22/tol-vs-gaso",
+      "firstSeen": "2026-12-16T04:57:14+00:00",
+      "openingTotal": 51.5,
+      "readings": [
+        {
+          "at": "2026-12-16T04:57:14+00:00",
+          "windMph": 15,
+          "windDir": "WNW",
+          "total": 53.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9805,5 +9865,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-15T08:21:07+00:00"
+  "updatedAt": "2026-12-16T04:57:15+00:00"
 }
