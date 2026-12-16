@@ -9708,6 +9708,13 @@
           "windDir": "E",
           "total": 55.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-16T20:10:25+00:00",
+          "windMph": 10,
+          "windDir": "E",
+          "total": 56.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9738,6 +9745,13 @@
           "windDir": null,
           "total": 38.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-16T20:10:25+00:00",
+          "windMph": 16,
+          "windDir": null,
+          "total": 39.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9765,6 +9779,13 @@
         {
           "at": "2026-12-16T04:57:14+00:00",
           "windMph": 14,
+          "windDir": null,
+          "total": 42.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-16T20:10:25+00:00",
+          "windMph": 13,
           "windDir": null,
           "total": 42.5,
           "book": "DraftKings"
@@ -9798,6 +9819,13 @@
           "windDir": null,
           "total": 48.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-16T20:10:25+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 48.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9827,6 +9855,43 @@
           "windMph": 15,
           "windDir": null,
           "total": 38.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-16T20:10:25+00:00",
+          "windMph": 18,
+          "windDir": null,
+          "total": 37.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401874409",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-22T18:30Z",
+      "homeTeam": "Miami (OH)",
+      "awayTeam": "Delaware",
+      "homeAbbr": "M-OH",
+      "awayAbbr": "DEL",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Juan Ram\u00f3n Loubriel Stadium",
+      "espnId": "401874409",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-22/del-vs-m-oh",
+      "firstSeen": "2026-12-16T20:10:25+00:00",
+      "openingTotal": 55.5,
+      "readings": [
+        {
+          "at": "2026-12-16T20:10:25+00:00",
+          "windMph": 10,
+          "windDir": "ESE",
+          "total": 55.5,
           "book": "DraftKings"
         }
       ],
@@ -9865,5 +9930,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-16T04:57:15+00:00"
+  "updatedAt": "2026-12-16T20:10:28+00:00"
 }
