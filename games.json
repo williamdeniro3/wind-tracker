@@ -9750,8 +9750,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 50.5,
+      "score": {
+        "home": 21,
+        "away": 31
+      },
       "bet": null
     },
     {
@@ -9788,6 +9791,13 @@
         },
         {
           "at": "2026-12-17T17:06:40+00:00",
+          "windMph": 17,
+          "windDir": null,
+          "total": 39.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-18T16:37:35+00:00",
           "windMph": 17,
           "windDir": null,
           "total": 39.5,
@@ -9836,6 +9846,13 @@
           "windDir": null,
           "total": 42.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-18T16:37:35+00:00",
+          "windMph": 12,
+          "windDir": null,
+          "total": 42.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9879,6 +9896,73 @@
           "windMph": 10,
           "windDir": null,
           "total": 48.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-18T16:37:35+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 48.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873132",
+      "league": "NFL",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00Z",
+      "homeTeam": "Houston",
+      "awayTeam": "Jacksonville",
+      "homeAbbr": "HOU",
+      "awayAbbr": "JAX",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Reliant Stadium",
+      "espnId": "401873132",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-jax-hou",
+      "firstSeen": "2026-12-18T16:37:35+00:00",
+      "openingTotal": 43.5,
+      "readings": [
+        {
+          "at": "2026-12-18T16:37:35+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 40.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873136",
+      "league": "NFL",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T21:25Z",
+      "homeTeam": "Los Angeles Rams",
+      "awayTeam": "Dallas",
+      "homeAbbr": "LAR",
+      "awayAbbr": "DAL",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "SoFi Stadium",
+      "espnId": "401873136",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-dal-lar",
+      "firstSeen": "2026-12-18T16:37:35+00:00",
+      "openingTotal": 52.5,
+      "readings": [
+        {
+          "at": "2026-12-18T16:37:35+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 51.5,
           "book": "DraftKings"
         }
       ],
@@ -9924,6 +10008,13 @@
           "windDir": null,
           "total": 37.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-18T16:37:35+00:00",
+          "windMph": 20,
+          "windDir": null,
+          "total": 37.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -9959,6 +10050,13 @@
           "at": "2026-12-17T17:06:40+00:00",
           "windMph": 8,
           "windDir": "E",
+          "total": 55.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-18T16:37:35+00:00",
+          "windMph": 9,
+          "windDir": "ESE",
           "total": 55.5,
           "book": "DraftKings"
         }
@@ -10021,6 +10119,13 @@
           "windDir": "S",
           "total": 50.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-18T16:37:35+00:00",
+          "windMph": 15,
+          "windDir": "S",
+          "total": 49.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10028,5 +10133,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-17T17:06:42+00:00"
+  "updatedAt": "2026-12-18T16:37:37+00:00"
 }
