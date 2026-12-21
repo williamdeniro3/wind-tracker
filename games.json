@@ -9818,8 +9818,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 39.5,
+      "score": {
+        "home": 13,
+        "away": 13
+      },
       "bet": null
     },
     {
@@ -9883,8 +9886,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 45.5,
+      "score": {
+        "home": 28,
+        "away": 7
+      },
       "bet": null
     },
     {
@@ -9948,8 +9954,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 48.5,
+      "score": {
+        "home": 20,
+        "away": 14
+      },
       "bet": null
     },
     {
@@ -9992,8 +10001,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 40.5,
+      "score": {
+        "home": 10,
+        "away": 16
+      },
       "bet": null
     },
     {
@@ -10036,8 +10048,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 52.5,
+      "score": {
+        "home": 30,
+        "away": 23
+      },
       "bet": null
     },
     {
@@ -10099,6 +10114,13 @@
           "windDir": null,
           "total": 36.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-21T20:05:08+00:00",
+          "windMph": 20,
+          "windDir": null,
+          "total": 36.5,
+          "book": "Draft Kings"
         }
       ],
       "closingTotal": null,
@@ -10157,6 +10179,13 @@
           "windDir": "ESE",
           "total": 55.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-21T20:05:08+00:00",
+          "windMph": 10,
+          "windDir": "ESE",
+          "total": 55.5,
+          "book": "Draft Kings"
         }
       ],
       "closingTotal": null,
@@ -10224,6 +10253,43 @@
           "windDir": "S",
           "total": 49.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-21T20:05:08+00:00",
+          "windMph": 15,
+          "windDir": "S",
+          "total": 49.5,
+          "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401874416",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-25T00:00Z",
+      "homeTeam": "UNLV",
+      "awayTeam": "San Diego State",
+      "homeAbbr": "UNLV",
+      "awayAbbr": "SDSU",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Clarence T.C. Ching Athletics Complex",
+      "espnId": "401874416",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-24/sdsu-vs-unlv",
+      "firstSeen": "2026-12-21T20:05:08+00:00",
+      "openingTotal": 51.5,
+      "readings": [
+        {
+          "at": "2026-12-21T20:05:08+00:00",
+          "windMph": 17,
+          "windDir": "ENE",
+          "total": 51.5,
+          "book": "Draft Kings"
         }
       ],
       "closingTotal": null,
@@ -10231,5 +10297,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-20T15:57:41+00:00"
+  "updatedAt": "2026-12-21T20:05:10+00:00"
 }
