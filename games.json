@@ -10123,8 +10123,11 @@
           "book": "Draft Kings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 37.5,
+      "score": {
+        "home": 20,
+        "away": 23
+      },
       "bet": null
     },
     {
@@ -10186,6 +10189,13 @@
           "windDir": "ESE",
           "total": 55.5,
           "book": "Draft Kings"
+        },
+        {
+          "at": "2026-12-22T17:51:36+00:00",
+          "windMph": 10,
+          "windDir": "ESE",
+          "total": 58.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10295,7 +10305,127 @@
       "closingTotal": null,
       "score": null,
       "bet": null
+    },
+    {
+      "id": "NFL-401873140",
+      "league": "NFL",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-25T01:15Z",
+      "homeTeam": "Philadelphia",
+      "awayTeam": "Houston",
+      "homeAbbr": "PHI",
+      "awayAbbr": "HOU",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Lincoln Financial Field",
+      "espnId": "401873140",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-hou-phi",
+      "firstSeen": "2026-12-22T17:51:36+00:00",
+      "openingTotal": 41.5,
+      "readings": [
+        {
+          "at": "2026-12-22T17:51:36+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 36.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873141",
+      "league": "NFL",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-25T18:00Z",
+      "homeTeam": "Chicago",
+      "awayTeam": "Green Bay",
+      "homeAbbr": "CHI",
+      "awayAbbr": "GB",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Soldier Field",
+      "espnId": "401873141",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-gb-chi",
+      "firstSeen": "2026-12-22T17:51:36+00:00",
+      "openingTotal": 47.5,
+      "readings": [
+        {
+          "at": "2026-12-22T17:51:36+00:00",
+          "windMph": 20,
+          "windDir": null,
+          "total": 49.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873146",
+      "league": "NFL",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-27T18:00Z",
+      "homeTeam": "Atlanta",
+      "awayTeam": "Tampa Bay",
+      "homeAbbr": "ATL",
+      "awayAbbr": "TB",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Mercedes-Benz Stadium",
+      "espnId": "401873146",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-tb-atl",
+      "firstSeen": "2026-12-22T17:51:36+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-22T17:51:36+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 42.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873150",
+      "league": "NFL",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-27T18:00Z",
+      "homeTeam": "Miami",
+      "awayTeam": "Los Angeles Chargers",
+      "homeAbbr": "MIA",
+      "awayAbbr": "LAC",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Hard Rock Stadium",
+      "espnId": "401873150",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-lac-mia",
+      "firstSeen": "2026-12-22T17:51:36+00:00",
+      "openingTotal": 44.5,
+      "readings": [
+        {
+          "at": "2026-12-22T17:51:36+00:00",
+          "windMph": 12,
+          "windDir": null,
+          "total": 41.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
     }
   ],
-  "updatedAt": "2026-12-21T20:05:10+00:00"
+  "updatedAt": "2026-12-22T17:51:37+00:00"
 }
