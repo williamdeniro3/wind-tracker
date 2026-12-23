@@ -10198,8 +10198,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 58.5,
+      "score": {
+        "home": 28,
+        "away": 9
+      },
       "bet": null
     },
     {
@@ -10228,8 +10231,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 50.5,
+      "score": {
+        "home": 21,
+        "away": 13
+      },
       "bet": null
     },
     {
@@ -10270,6 +10276,39 @@
           "windDir": "S",
           "total": 49.5,
           "book": "Draft Kings"
+        }
+      ],
+      "closingTotal": 47.5,
+      "score": {
+        "home": 41,
+        "away": 23
+      },
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401874415",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-24T19:30Z",
+      "homeTeam": "Tulane",
+      "awayTeam": "Wyoming",
+      "homeAbbr": "TULN",
+      "awayAbbr": "WYO",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "University Stadium (NM)",
+      "espnId": "401874415",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-24/wyo-vs-tul",
+      "firstSeen": "2026-12-23T17:45:41+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-23T17:45:41+00:00",
+          "windMph": 10,
+          "windDir": "W",
+          "total": 46.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10330,6 +10369,13 @@
           "windDir": null,
           "total": 36.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-23T17:45:41+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 36.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10360,6 +10406,13 @@
           "windDir": null,
           "total": 49.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-23T17:45:41+00:00",
+          "windMph": 20,
+          "windDir": null,
+          "total": 48.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10386,6 +10439,13 @@
       "readings": [
         {
           "at": "2026-12-22T17:51:36+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 42.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-23T17:45:41+00:00",
           "windMph": 10,
           "windDir": null,
           "total": 42.5,
@@ -10420,6 +10480,13 @@
           "windDir": null,
           "total": 41.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-23T17:45:41+00:00",
+          "windMph": 7,
+          "windDir": null,
+          "total": 41.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10427,5 +10494,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-22T17:51:37+00:00"
+  "updatedAt": "2026-12-23T17:45:42+00:00"
 }
