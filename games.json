@@ -10309,6 +10309,13 @@
           "windDir": "W",
           "total": 46.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-24T17:34:20+00:00",
+          "windMph": 10,
+          "windDir": "NW",
+          "total": 46.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10376,6 +10383,13 @@
           "windDir": null,
           "total": 36.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-24T17:34:20+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 35.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10409,6 +10423,13 @@
         },
         {
           "at": "2026-12-23T17:45:41+00:00",
+          "windMph": 20,
+          "windDir": null,
+          "total": 48.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-24T17:34:20+00:00",
           "windMph": 20,
           "windDir": null,
           "total": 48.5,
@@ -10450,6 +10471,13 @@
           "windDir": null,
           "total": 42.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-24T17:34:20+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 42.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10487,6 +10515,43 @@
           "windDir": null,
           "total": 41.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-24T17:34:20+00:00",
+          "windMph": 6,
+          "windDir": null,
+          "total": 42.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401874425",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-29T22:30Z",
+      "homeTeam": "Clemson",
+      "awayTeam": "Oklahoma State",
+      "homeAbbr": "CLEM",
+      "awayAbbr": "OKST",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Camping World Stadium",
+      "espnId": "401874425",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-29/okst-vs-clem",
+      "firstSeen": "2026-12-24T17:34:20+00:00",
+      "openingTotal": 52.5,
+      "readings": [
+        {
+          "at": "2026-12-24T17:34:20+00:00",
+          "windMph": 10,
+          "windDir": "NW",
+          "total": 51.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10494,5 +10559,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-23T17:45:42+00:00"
+  "updatedAt": "2026-12-24T17:34:23+00:00"
 }
