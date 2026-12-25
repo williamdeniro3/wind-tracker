@@ -10318,8 +10318,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 46.5,
+      "score": {
+        "home": 26,
+        "away": 34
+      },
       "bet": null
     },
     {
@@ -10348,8 +10351,11 @@
           "book": "Draft Kings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 50.5,
+      "score": {
+        "home": 47,
+        "away": 25
+      },
       "bet": null
     },
     {
@@ -10392,8 +10398,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 35.5,
+      "score": {
+        "home": 13,
+        "away": 17
+      },
       "bet": null
     },
     {
@@ -10433,6 +10442,13 @@
           "windMph": 20,
           "windDir": null,
           "total": 48.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-25T17:30:12+00:00",
+          "windMph": 20,
+          "windDir": null,
+          "total": 47.5,
           "book": "DraftKings"
         }
       ],
@@ -10475,6 +10491,13 @@
         {
           "at": "2026-12-24T17:34:20+00:00",
           "windMph": 10,
+          "windDir": null,
+          "total": 42.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-25T17:30:12+00:00",
+          "windMph": 5,
           "windDir": null,
           "total": 42.5,
           "book": "DraftKings"
@@ -10522,6 +10545,73 @@
           "windDir": null,
           "total": 42.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-25T17:30:12+00:00",
+          "windMph": 5,
+          "windDir": null,
+          "total": 42.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401915453",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-28T22:00Z",
+      "homeTeam": "Arizona",
+      "awayTeam": "Duke",
+      "homeAbbr": "ARIZ",
+      "awayAbbr": "DUKE",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Snapdragon Stadium",
+      "espnId": "401915453",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-28/duke-vs-ua",
+      "firstSeen": "2026-12-25T17:30:12+00:00",
+      "openingTotal": 51.5,
+      "readings": [
+        {
+          "at": "2026-12-25T17:30:12+00:00",
+          "windMph": 10,
+          "windDir": "SW",
+          "total": 51.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401874424",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2026-12-29T19:00Z",
+      "homeTeam": "South Carolina",
+      "awayTeam": "East Carolina",
+      "homeAbbr": "SC",
+      "awayAbbr": "ECU",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Protective Stadium",
+      "espnId": "401874424",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-29/ecu-vs-sc",
+      "firstSeen": "2026-12-25T17:30:12+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-25T17:30:12+00:00",
+          "windMph": 10,
+          "windDir": "NW",
+          "total": 46.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10552,6 +10642,43 @@
           "windDir": "NW",
           "total": 51.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-25T17:30:12+00:00",
+          "windMph": 5,
+          "windDir": "NW",
+          "total": 51.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NCAAF-401874431",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2027-01-01T00:30Z",
+      "homeTeam": "Missouri",
+      "awayTeam": "Baylor",
+      "homeAbbr": "MIZ",
+      "awayAbbr": "BAY",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Reliant Stadium",
+      "espnId": "401874431",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2026-12-31/bay-vs-mizz",
+      "firstSeen": "2026-12-25T17:30:12+00:00",
+      "openingTotal": 48.5,
+      "readings": [
+        {
+          "at": "2026-12-25T17:30:12+00:00",
+          "windMph": 10,
+          "windDir": "SE",
+          "total": 42.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10559,5 +10686,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-24T17:34:23+00:00"
+  "updatedAt": "2026-12-25T17:30:13+00:00"
 }
