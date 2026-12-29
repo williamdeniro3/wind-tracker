@@ -10628,8 +10628,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 50.5,
+      "score": {
+        "home": 24,
+        "away": 14
+      },
       "bet": null
     },
     {
@@ -10728,6 +10731,13 @@
           "windDir": "WNW",
           "total": 50.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-29T18:34:55+00:00",
+          "windMph": 5,
+          "windDir": "WNW",
+          "total": 49.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10784,7 +10794,187 @@
       "closingTotal": null,
       "score": null,
       "bet": null
+    },
+    {
+      "id": "NFL-401873158",
+      "league": "NFL",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T01:00Z",
+      "homeTeam": "Los Angeles Chargers",
+      "awayTeam": "Kansas City",
+      "homeAbbr": "LAC",
+      "awayAbbr": "KC",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "SoFi Stadium",
+      "espnId": "401873158",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-kc-lac",
+      "firstSeen": "2026-12-29T18:34:55+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-29T18:34:55+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 43.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873164",
+      "league": "NFL",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T18:00Z",
+      "homeTeam": "Atlanta",
+      "awayTeam": "New Orleans",
+      "homeAbbr": "ATL",
+      "awayAbbr": "NO",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Mercedes-Benz Stadium",
+      "espnId": "401873164",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-no-atl",
+      "firstSeen": "2026-12-29T18:34:55+00:00",
+      "openingTotal": 44.5,
+      "readings": [
+        {
+          "at": "2026-12-29T18:34:55+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 44.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873165",
+      "league": "NFL",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T18:00Z",
+      "homeTeam": "Dallas",
+      "awayTeam": "New York Giants",
+      "homeAbbr": "DAL",
+      "awayAbbr": "NYG",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "AT&T Stadium",
+      "espnId": "401873165",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-nyg-dal",
+      "firstSeen": "2026-12-29T18:34:55+00:00",
+      "openingTotal": 49.5,
+      "readings": [
+        {
+          "at": "2026-12-29T18:34:55+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 53.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873166",
+      "league": "NFL",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T18:00Z",
+      "homeTeam": "Tennessee",
+      "awayTeam": "Pittsburgh",
+      "homeAbbr": "TEN",
+      "awayAbbr": "PIT",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Nissan Stadium",
+      "espnId": "401873166",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-pit-ten",
+      "firstSeen": "2026-12-29T18:34:55+00:00",
+      "openingTotal": 42.5,
+      "readings": [
+        {
+          "at": "2026-12-29T18:34:55+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 37.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873170",
+      "league": "NFL",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T21:25Z",
+      "homeTeam": "San Francisco",
+      "awayTeam": "Philadelphia",
+      "homeAbbr": "SF",
+      "awayAbbr": "PHI",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Levi's Stadium",
+      "espnId": "401873170",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-phi-sf",
+      "firstSeen": "2026-12-29T18:34:55+00:00",
+      "openingTotal": 45.5,
+      "readings": [
+        {
+          "at": "2026-12-29T18:34:55+00:00",
+          "windMph": 18,
+          "windDir": null,
+          "total": 40.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873169",
+      "league": "NFL",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T21:25Z",
+      "homeTeam": "Chicago",
+      "awayTeam": "Detroit",
+      "homeAbbr": "CHI",
+      "awayAbbr": "DET",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Soldier Field",
+      "espnId": "401873169",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-det-chi",
+      "firstSeen": "2026-12-29T18:34:55+00:00",
+      "openingTotal": 49.5,
+      "readings": [
+        {
+          "at": "2026-12-29T18:34:55+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 49.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
     }
   ],
-  "updatedAt": "2026-12-28T21:23:06+00:00"
+  "updatedAt": "2026-12-29T18:34:57+00:00"
 }
