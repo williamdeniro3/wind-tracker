@@ -10675,8 +10675,11 @@
           "book": "Draft Kings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 48.5,
+      "score": {
+        "home": 35,
+        "away": 27
+      },
       "bet": null
     },
     {
@@ -10740,8 +10743,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 48.5,
+      "score": {
+        "home": 21,
+        "away": 44
+      },
       "bet": null
     },
     {
@@ -10796,6 +10802,36 @@
       "bet": null
     },
     {
+      "id": "NCAAF-401874321",
+      "league": "NCAAF",
+      "season": 2026,
+      "week": 1,
+      "kickoff": "2027-01-02T01:00Z",
+      "homeTeam": "Wake Forest",
+      "awayTeam": "Texas",
+      "homeAbbr": "WAKE",
+      "awayAbbr": "TEX",
+      "neutralSite": true,
+      "dome": false,
+      "venue": "Rose Bowl",
+      "espnId": "401874321",
+      "weatherUrl": "https://www.mysportsweather.com/ncaaf/2027-01-01/tex-vs-wf",
+      "firstSeen": "2026-12-30T23:00:54+00:00",
+      "openingTotal": 51.5,
+      "readings": [
+        {
+          "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 15,
+          "windDir": "SSE",
+          "total": 43.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
       "id": "NFL-401873158",
       "league": "NFL",
       "season": 2026,
@@ -10816,6 +10852,13 @@
         {
           "at": "2026-12-29T18:34:55+00:00",
           "windMph": 10,
+          "windDir": null,
+          "total": 43.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 15,
           "windDir": null,
           "total": 43.5,
           "book": "DraftKings"
@@ -10849,6 +10892,13 @@
           "windDir": null,
           "total": 44.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 45.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10875,6 +10925,13 @@
       "readings": [
         {
           "at": "2026-12-29T18:34:55+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 53.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-30T23:00:54+00:00",
           "windMph": 15,
           "windDir": null,
           "total": 53.5,
@@ -10909,6 +10966,13 @@
           "windDir": null,
           "total": 37.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 38.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10938,6 +11002,13 @@
           "windMph": 18,
           "windDir": null,
           "total": 40.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 18,
+          "windDir": null,
+          "total": 41.5,
           "book": "DraftKings"
         }
       ],
@@ -10969,6 +11040,43 @@
           "windDir": null,
           "total": 49.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 49.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873171",
+      "league": "NFL",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-05T01:15Z",
+      "homeTeam": "Green Bay",
+      "awayTeam": "Houston",
+      "homeAbbr": "GB",
+      "awayAbbr": "HOU",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "Lambeau Field",
+      "espnId": "401873171",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-hou-gb",
+      "firstSeen": "2026-12-30T23:00:54+00:00",
+      "openingTotal": 42.5,
+      "readings": [
+        {
+          "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 12,
+          "windDir": null,
+          "total": 41.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10976,5 +11084,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-29T18:34:57+00:00"
+  "updatedAt": "2026-12-30T23:00:56+00:00"
 }
