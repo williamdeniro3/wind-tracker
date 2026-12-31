@@ -10825,6 +10825,13 @@
           "windDir": "SSE",
           "total": 43.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-31T18:27:50+00:00",
+          "windMph": 10,
+          "windDir": "SSW",
+          "total": 43.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10862,6 +10869,13 @@
           "windDir": null,
           "total": 43.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-31T18:27:50+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 44.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10895,6 +10909,13 @@
         },
         {
           "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 45.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-31T18:27:50+00:00",
           "windMph": 10,
           "windDir": null,
           "total": 45.5,
@@ -10936,6 +10957,13 @@
           "windDir": null,
           "total": 53.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-31T18:27:50+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 53.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10969,6 +10997,43 @@
         },
         {
           "at": "2026-12-30T23:00:54+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 38.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-31T18:27:50+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 38.5,
+          "book": "DraftKings"
+        }
+      ],
+      "closingTotal": null,
+      "score": null,
+      "bet": null
+    },
+    {
+      "id": "NFL-401873163",
+      "league": "NFL",
+      "season": 2026,
+      "week": 17,
+      "kickoff": "2027-01-03T18:00Z",
+      "homeTeam": "New York Jets",
+      "awayTeam": "Minnesota",
+      "homeAbbr": "NYJ",
+      "awayAbbr": "MIN",
+      "neutralSite": false,
+      "dome": false,
+      "venue": "MetLife Stadium",
+      "espnId": "401873163",
+      "weatherUrl": "https://www.mysportsweather.com/nfl#match-min-nyj",
+      "firstSeen": "2026-12-31T18:27:50+00:00",
+      "openingTotal": 40.5,
+      "readings": [
+        {
+          "at": "2026-12-31T18:27:50+00:00",
           "windMph": 10,
           "windDir": null,
           "total": 38.5,
@@ -11010,6 +11075,13 @@
           "windDir": null,
           "total": 41.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-31T18:27:50+00:00",
+          "windMph": 12,
+          "windDir": null,
+          "total": 41.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -11047,6 +11119,13 @@
           "windDir": null,
           "total": 49.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-31T18:27:50+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 49.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -11077,6 +11156,13 @@
           "windDir": null,
           "total": 41.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2026-12-31T18:27:50+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 41.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -11084,5 +11170,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-30T23:00:56+00:00"
+  "updatedAt": "2026-12-31T18:27:52+00:00"
 }
