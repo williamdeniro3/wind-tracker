@@ -10797,8 +10797,11 @@
           "book": "DraftKings"
         }
       ],
-      "closingTotal": null,
-      "score": null,
+      "closingTotal": 45.5,
+      "score": {
+        "home": 31,
+        "away": 28
+      },
       "bet": null
     },
     {
@@ -10831,6 +10834,13 @@
           "windMph": 10,
           "windDir": "SSW",
           "total": 43.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
+          "windMph": 10,
+          "windDir": "SW",
+          "total": 45.5,
           "book": "DraftKings"
         }
       ],
@@ -10876,6 +10886,13 @@
           "windDir": null,
           "total": 44.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 44.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -10916,6 +10933,13 @@
         },
         {
           "at": "2026-12-31T18:27:50+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 45.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
           "windMph": 10,
           "windDir": null,
           "total": 45.5,
@@ -10964,6 +10988,13 @@
           "windDir": null,
           "total": 53.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 53.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -11008,6 +11039,13 @@
           "windDir": null,
           "total": 38.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 38.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -11035,6 +11073,13 @@
         {
           "at": "2026-12-31T18:27:50+00:00",
           "windMph": 10,
+          "windDir": null,
+          "total": 38.5,
+          "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
+          "windMph": 12,
           "windDir": null,
           "total": 38.5,
           "book": "DraftKings"
@@ -11082,6 +11127,13 @@
           "windDir": null,
           "total": 41.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
+          "windMph": 8,
+          "windDir": null,
+          "total": 38.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -11126,6 +11178,13 @@
           "windDir": null,
           "total": 49.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
+          "windMph": 15,
+          "windDir": null,
+          "total": 49.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -11163,6 +11222,13 @@
           "windDir": null,
           "total": 41.5,
           "book": "DraftKings"
+        },
+        {
+          "at": "2027-01-01T18:45:18+00:00",
+          "windMph": 10,
+          "windDir": null,
+          "total": 41.5,
+          "book": "DraftKings"
         }
       ],
       "closingTotal": null,
@@ -11170,5 +11236,5 @@
       "bet": null
     }
   ],
-  "updatedAt": "2026-12-31T18:27:52+00:00"
+  "updatedAt": "2027-01-01T18:45:19+00:00"
 }
